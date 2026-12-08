@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080606">
+  <title>Gauri Tawade | Full Stack Developer &amp; AI Engineer</title>
+  <meta name="description" content="Portfolio of Gauri Tawade, MCA student and Full Stack Developer working with Python, Django, JavaScript, SQL and data tools like NumPy and Pandas.">
+  <meta name="keywords" content="Gauri Tawade, Full Stack Developer, AI Engineer, Software Developer, Python, Django, Portfolio">
+  <meta name="author" content="Gauri Tawade">
+  <meta property="og:title" content="Gauri Tawade | Full Stack Developer">
+  <meta property="og:description" content="Full Stack, Software and AI-focused developer portfolio.">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts, Bootstrap, Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Space+Grotesk:wght@500;700&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== Navigation ===== -->
+<nav class="navbar navbar-expand-xl fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="#home">Gauri<span>Tawade</span></a>
+    <div class="d-flex align-items-center gap-2 order-xl-3">
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle light and dark theme"><i class="bi bi-sun"></i></button>
+      <button class="navbar-toggler icon-btn" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Open menu">
+        <i class="bi bi-list"></i>
+      </button>
+    </div>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto me-xl-3">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <!-- ===== Home ===== -->
+  <section id="home" class="hero">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7 order-2 order-lg-1 reveal">
+          <p class="hello">Hi, I’m</p>
+          <h1 class="hero-name">Gauri Tawade</h1>
+          <h2 class="hero-role">I build as a <span id="typed" class="typed"></span><span class="cursor">|</span></h2>
+          <p class="hero-intro">MCA student and former Software Developer Intern building web applications end to end, from Django back ends and SQL databases to clean, responsive interfaces, with a growing focus on data and AI.</p>
+          <div class="d-flex flex-wrap gap-3">
+            <!-- Placeholder: add your resume as assets/resume.pdf -->
+            <a href="assets/resume.pdf" class="btn btn-glow" download><i class="bi bi-download me-2"></i>Download resume</a>
+            <a href="#projects" class="btn btn-ghost">View projects</a>
+          </div>
+        </div>
+        <div class="col-lg-5 order-1 order-lg-2 text-center reveal">
+          <div class="photo-ring">
+            <!-- Placeholder: replace assets/profile.jpg with your photo -->
+            <img src="assets/profile.jpg" alt="Gauri Tawade" width="300" height="300" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="photo-fallback">GT</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4 reveal"><h2 class="section-title">About me</h2></div>
+        <div class="col-lg-8 reveal">
+          <p class="lead-text">I’m a Master of Computer Applications student at KBC North Maharashtra University who enjoys turning ideas into working software.</p>
+          <p>During my six-month internship at Abuzz WebTech, I designed the database and built internal dashboards for a job portal used daily by the team. My core stack is Python and Django on the server, SQL and MySQL for data, and HTML, CSS and JavaScript on the front end. I care about readable code, sensible database design and interfaces that feel simple to use.</p>
+          <p>Alongside full-stack work, I explore data analysis with NumPy, Pandas and Matplotlib, and I’m building toward AI engineering. I’m looking for Full Stack Developer, Software Developer and AI Engineer roles where I can learn fast and ship useful products.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== What I do ===== -->
+  <section id="services" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">What I do</h2>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3 reveal">
+          <div class="flip-card" tabindex="0" role="button" aria-label="Back-end development: show tools and languages">
+            <div class="flip-inner">
+              <div class="flip-face flip-front">
+                <i class="bi bi-server"></i><h3>Back-end development</h3>
+                <p>Building server-side logic, data models and views with Python and Django.</p>
+                <span class="flip-hint"><i class="bi bi-arrow-repeat"></i> Tools I use</span>
+              </div>
+              <div class="flip-face flip-back">
+                <h3>Back-end tools &amp; languages</h3>
+                <ul class="chips"><li>Python</li><li>Django</li><li>MySQL</li><li>REST APIs</li><li>JSON</li></ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 reveal">
+          <div class="flip-card" tabindex="0" role="button" aria-label="Front-end interfaces: show tools and languages">
+            <div class="flip-inner">
+              <div class="flip-face flip-front">
+                <i class="bi bi-window-sidebar"></i><h3>Front-end interfaces</h3>
+                <p>Turning designs into responsive pages with HTML, CSS and JavaScript that work on any screen.</p>
+                <span class="flip-hint"><i class="bi bi-arrow-repeat"></i> Tools I use</span>
+              </div>
+              <div class="flip-face flip-back">
+                <h3>Front-end tools &amp; languages</h3>
+                <ul class="chips"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 reveal">
+          <div class="flip-card" tabindex="0" role="button" aria-label="Database design: show tools and languages">
+            <div class="flip-inner">
+              <div class="flip-face flip-front">
+                <i class="bi bi-diagram-3"></i><h3>Database design</h3>
+                <p>Structuring tables and writing SQL queries in MySQL to store and answer questions about data.</p>
+                <span class="flip-hint"><i class="bi bi-arrow-repeat"></i> Tools I use</span>
+              </div>
+              <div class="flip-face flip-back">
+                <h3>Database tools &amp; languages</h3>
+                <ul class="chips"><li>SQL</li><li>MySQL</li></ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 reveal">
+          <div class="flip-card" tabindex="0" role="button" aria-label="Data analysis: show tools and languages">
+            <div class="flip-inner">
+              <div class="flip-face flip-front">
+                <i class="bi bi-graph-up-arrow"></i><h3>Data analysis</h3>
+                <p>Cleaning, exploring and charting datasets with Pandas, NumPy and Matplotlib.</p>
+                <span class="flip-hint"><i class="bi bi-arrow-repeat"></i> Tools I use</span>
+              </div>
+              <div class="flip-face flip-back">
+                <h3>Data tools &amp; languages</h3>
+                <ul class="chips"><li>Python</li><li>Pandas</li><li>NumPy</li><li>Matplotlib</li><li>Scikit-learn</li></ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Skills ===== -->
+  <section id="skills" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Skills</h2>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3 reveal"><div class="glass skill-card">
+          <i class="bi bi-layers"></i><h3>Full stack</h3><p class="skill-desc">Complete web apps, from server to browser.</p>
+          <ul class="chips"><li>Python</li><li>Django</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>REST APIs</li><li>JSON</li></ul>
+        </div></div>
+        <div class="col-md-6 col-lg-3 reveal"><div class="glass skill-card">
+          <i class="bi bi-cpu"></i><h3>Data &amp; AI</h3><p class="skill-desc">Analysis and visualization, my path into AI.</p>
+          <ul class="chips"><li>NumPy</li><li>Pandas</li><li>Matplotlib</li><li>Scikit-learn</li></ul>
+        </div></div>
+        <div class="col-md-6 col-lg-3 reveal"><div class="glass skill-card">
+          <i class="bi bi-database"></i><h3>Database</h3><p class="skill-desc">Relational data and query writing.</p>
+          <ul class="chips"><li>SQL</li><li>MySQL</li></ul>
+        </div></div>
+        <div class="col-md-6 col-lg-3 reveal"><div class="glass skill-card">
+          <i class="bi bi-git"></i><h3>Tools</h3><p class="skill-desc">Version control and collaboration.</p>
+          <ul class="chips"><li>Git</li><li>GitHub</li></ul>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Education (a real sequence, so a timeline) ===== -->
+  <section id="education" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Education</h2>
+      <ol class="timeline">
+        <li class="reveal"><span class="year">2024 – 2026</span>
+          <div class="glass"><h3>Master of Computer Applications (MCA)</h3><p>KBC North Maharashtra University</p></div></li>
+        <li class="reveal"><span class="year">2021 – 2024</span>
+          <div class="glass"><h3>Bachelor of Computer Applications (BCA)</h3><p>KBC North Maharashtra University</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== Experience ===== -->
+  <section id="experience" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Experience</h2>
+      <ol class="timeline">
+        <li class="reveal"><span class="year">Jan 2025 – Jun 2025 (6 months)</span>
+          <div class="glass exp-card">
+            <h3>Software Developer Intern</h3>
+            <p class="exp-org">Abuzz WebTech Pvt. Ltd. · Job Portal Web Application</p>
+            <ul class="exp-points">
+              <li>Designed a normalized MySQL database of 10+ tables for a job portal and validated data integrity against 500+ seeded records.</li>
+              <li>Built job-posting, applicant-tracking and shortlisting dashboards on the MySQL database, used daily by the internal team.</li>
+              <li>Consumed REST APIs and JSON data to power job search and filtering.</li>
+              <li>Used Git for version control, wrote unit tests for core logic and debugged issues before each release.</li>
+            </ul>
+            <ul class="chips"><li>MySQL</li><li>REST APIs</li><li>JSON</li><li>Git</li><li>Unit testing</li></ul>
+          </div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== Projects ===== -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Projects</h2>
+      <div class="row g-4">
+        <div class="col-md-6 reveal">
+          <article class="glass project-card" tabindex="0">
+            <div class="project-top"><i class="bi bi-flower1"></i><span class="tag">Live web app</span></div>
+            <h3>Mauli Agro</h3>
+            <p>A deployed web application for an agriculture business. Open the live site to explore it.</p>
+            <div class="project-links">
+              <a href="https://mauli-agro.onrender.com/" target="_blank" rel="noopener" class="btn btn-glow btn-sm"><i class="bi bi-box-arrow-up-right me-1"></i>Live demo</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 reveal">
+          <article class="glass project-card" tabindex="0">
+            <div class="project-top"><i class="bi bi-bar-chart-line"></i><span class="tag">SQL</span></div>
+            <h3>Social Media Database Analysis</h3>
+            <p>A SQL analysis project exploring a social media database. The repository holds the queries and findings.</p>
+            <div class="project-links">
+              <a href="https://github.com/gauri-tawade/social-media-sql-analysis" target="_blank" rel="noopener" class="btn btn-ghost btn-sm"><i class="bi bi-github me-1"></i>View code</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 reveal">
+          <article class="glass project-card" tabindex="0">
+            <div class="project-top"><i class="bi bi-music-note-beamed"></i><span class="tag">Machine learning</span></div>
+            <h3>Music Recommender System</h3>
+            <p>Recommends similar songs from a 1,000-song dataset. I cleaned the raw metadata, engineered genre, artist, tempo and mood features, and used cosine similarity to find matching tracks, then checked the results by hand for relevance.</p>
+            <ul class="chips mb-3"><li>Python</li><li>Pandas</li><li>NumPy</li><li>Scikit-learn</li></ul>
+            <div class="project-links">
+              <a href="https://github.com/gauri-creator" target="_blank" rel="noopener" class="btn btn-ghost btn-sm"><i class="bi bi-github me-1"></i>View code</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 reveal">
+          <article class="glass project-card" tabindex="0">
+            <div class="project-top"><i class="bi bi-bus-front"></i><span class="tag">Web app</span></div>
+            <h3>Bus Management System</h3>
+            <p>Bookings for 5 bus routes plus an admin dashboard to manage buses, routes and bookings. Built on a normalized MySQL schema across users, buses, routes and schedules that removed duplicate booking records.</p>
+            <ul class="chips mb-3"><li>MySQL</li><li>SQL</li><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+            <div class="project-links">
+              <a href="https://github.com/gauri-creator" target="_blank" rel="noopener" class="btn btn-ghost btn-sm"><i class="bi bi-github me-1"></i>View code</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 reveal">
+          <article class="glass project-card" tabindex="0">
+            <div class="project-top"><i class="bi bi-signpost-split"></i><span class="tag">Live web app</span></div>
+            <h3>Dhule Agar Depot Bus Timetable</h3>
+            <p>Lets travellers search MSRTC Dhule Agar depot buses by number, route or bus stop, and check today’s timetable, live bus status, ETA/ETD and platform numbers.</p>
+            <div class="project-links">
+              <a href="https://dhule-depot.vercel.app/" target="_blank" rel="noopener" class="btn btn-glow btn-sm"><i class="bi bi-box-arrow-up-right me-1"></i>Live demo</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 reveal">
+          <a href="https://github.com/gauri-tawade" target="_blank" rel="noopener" class="glass more-card">
+            <i class="bi bi-github"></i>
+            <span><strong>More on GitHub</strong><br><small>Browse my other repositories and practice work.</small></span>
+            <i class="bi bi-arrow-up-right ms-auto"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Roles I'm looking for ===== -->
+  <section id="roles" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Roles I’m looking for</h2>
+      <div class="row g-4">
+        <div class="col-lg-4 reveal"><div class="glass role-card">
+          <h3>Full Stack Developer</h3>
+          <p>Django back ends, MySQL databases and responsive front ends, owned end to end.</p></div></div>
+        <div class="col-lg-4 reveal"><div class="glass role-card">
+          <h3>Software Developer</h3>
+          <p>Writing clean, maintainable Python and JavaScript as part of a team using Git workflows.</p></div></div>
+        <div class="col-lg-4 reveal"><div class="glass role-card">
+          <h3>AI Engineer</h3>
+          <p>Applying my data skills in NumPy, Pandas and Matplotlib while growing into machine learning.</p></div></div>
+      </div>
+      <div class="glass cta-band reveal">
+        <p class="mb-0">Available for full-time roles and internships after completing my MCA in 2026.</p>
+        <a href="#contact" class="btn btn-glow">Get in touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Let’s talk</h2>
+      <div class="row g-4">
+        <div class="col-lg-5 reveal">
+          <p class="lead-text">Hiring for a developer role, or have a project in mind? I usually reply within a day.</p>
+          <ul class="contact-list">
+            <li><i class="bi bi-envelope"></i><a href="mailto:tawadegauri402@gmail.com">tawadegauri402@gmail.com</a></li>
+            <li><i class="bi bi-telephone"></i><a href="tel:+918999238206">+91 89992 38206</a></li>
+            <li><i class="bi bi-linkedin"></i><a href="https://www.linkedin.com/in/gauri-tawade" target="_blank" rel="noopener">linkedin.com/in/gauri-tawade</a></li>
+            <li><i class="bi bi-github"></i><a href="https://github.com/gauri-tawade/gauri-tawade" target="_blank" rel="noopener">github.com/gauri-tawade</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-7 reveal">
+          <form id="contactForm" class="glass p-4" novalidate>
+            <div class="row g-3">
+              <div class="col-sm-6"><label for="name" class="form-label">Name</label>
+                <input id="name" class="form-control" required></div>
+              <div class="col-sm-6"><label for="email" class="form-label">Email</label>
+                <input id="email" type="email" class="form-control" required></div>
+              <div class="col-12"><label for="message" class="form-label">Message</label>
+                <textarea id="message" rows="5" class="form-control" required></textarea></div>
+              <div class="col-12 d-flex flex-wrap align-items-center gap-3">
+                <button type="submit" class="btn btn-glow"><i class="bi bi-send me-2"></i>Send message</button>
+                <span id="formStatus" class="form-status" role="status"></span>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container d-flex flex-wrap justify-content-between gap-2">
+    <span>© <span id="year"></span> Gauri Tawade</span>
+    <a href="#home">Back to top <i class="bi bi-arrow-up"></i></a>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+<script src="script.js" defer></script>
+</body>
+</html>
